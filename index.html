@@ -1,275 +1,112 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Projects - Naba</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f3efff;
-            color: #29234b;
-        }
-
-        nav {
-            background: #6639c9;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        nav h2 {
-            color: white;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #ffe08a;
-        }
-
-        .header {
-            text-align: center;
-            padding: 45px 15px 25px;
-        }
-
-        .header h1 {
-            color: #6639c9;
-            font-size: 35px;
-            margin-bottom: 12px;
-        }
-
-        .header p {
-            color: #625b78;
-            font-size: 17px;
-        }
-
-        .projects {
-            max-width: 1150px;
-            margin: 20px auto 60px;
-            padding: 30px;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 28px;
-        }
-
-        .project-card {
-            background: white;
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: 0 5px 20px rgba(90, 60, 160, 0.12);
-            transition: 0.3s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-9px);
-            box-shadow: 0 12px 28px rgba(90, 60, 160, 0.22);
-        }
-
-        .project-card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            display: block;
-        }
-
-        .project-info {
-            padding: 22px;
-        }
-
-        .project-info h2 {
-            color: #6035bd;
-            margin-bottom: 12px;
-            font-size: 22px;
-        }
-
-        .project-info p {
-            color: #666078;
-            line-height: 1.7;
-            margin-bottom: 16px;
-        }
-
-        .technology {
-            margin-bottom: 15px;
-        }
-
-        .technology span {
-            display: inline-block;
-            background: #eee7ff;
-            color: #6035bd;
-            padding: 7px 12px;
-            border-radius: 20px;
-            font-size: 13px;
-            margin: 4px 3px 4px 0;
-        }
-
-        .project-btn {
-            display: inline-block;
-            background: #7044d2;
-            color: white;
-            text-decoration: none;
-            padding: 10px 20px;
-            border-radius: 8px;
-            transition: 0.3s;
-        }
-
-        .project-btn:hover {
-            background: #49219f;
-        }
-
-        footer {
-            background: #6639c9;
-            color: white;
-            text-align: center;
-            padding: 22px;
-        }
-
-        @media (max-width: 768px) {
-            .projects {
-                grid-template-columns: 1fr;
-                padding: 20px;
-            }
-
-            nav {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 0 8px;
-            }
-
-            .header h1 {
-                font-size: 28px;
-            }
-        }
-    </style>
+    <title>Khandoker Fariya Afroje Naba | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <nav>
-        <h2>My Portfolio</h2>
+<header>
+    <h1>Khandoker Fariya Afroje Naba</h1>
+    <h3>Computer Science & Engineering Student</h3>
+    <p>Welcome to My Personal Portfolio</p>
+</header>
 
-        <div>
-            <a href="index.html">Home</a>
-            <a href="profile.html">My Profile</a>
-        </div>
-    </nav>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+</nav>
 
-    <section class="header">
-        <h1>My Projects</h1>
-        <p>Here are some projects I am learning to build.</p>
-    </section>
+<section>
+    <h2>Hello! Welcome to My Portfolio</h2>
 
-    <section class="projects">
+    <p>
+        I am Khandoker Fariya Afroje Naba,
+        a Computer Science and Engineering student at
+        Bangladesh Army International University of Science
+        and Technology (BAIUST).
+    </p>
 
-        <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9e?auto=format&fit=crop&w=900&q=80" alt="Calculator Project">
+    <p>
+        I am interested in Web Development, Programming
+        and exploring new technologies.
+    </p>
+</section>
 
-            <div class="project-info">
-                <h2>Calculator</h2>
-                <p>A simple calculator for performing addition, subtraction, multiplication and division.</p>
+<section>
+    <h2>My Interests</h2>
 
-                <div class="technology">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
+    <p>Web Development</p>
+    <p>Programming</p>
+    <p>Technology</p>
+    <p>Creative Projects</p>
+</section>
 
-                <a href="#" class="project-btn">View Project</a>
-            </div>
-        </div>
+<section>
+    <h2>My Projects</h2>
 
-        <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=80" alt="To Do List Project">
+    <p>Here are some projects I am learning to build.</p>
 
-            <div class="project-info">
-                <h2>To-Do List</h2>
-                <p>A task management application for organizing daily activities and completing tasks.</p>
-
-                <div class="technology">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-                <a href="#" class="project-btn">View Project</a>
-            </div>
-        </div>
+    <div class="project-container">
 
         <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80" alt="Student Management Project">
-
-            <div class="project-info">
-                <h2>Student Management System</h2>
-                <p>A simple system for managing student names, IDs and other student information.</p>
-
-                <div class="technology">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-                <a href="#" class="project-btn">View Project</a>
-            </div>
+            <h3>Calculator</h3>
+            <p>
+                A simple calculator for performing
+                addition, subtraction, multiplication
+                and division.
+            </p>
+            <p><b>Technology:</b> HTML, CSS, JavaScript</p>
         </div>
 
         <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80" alt="Online Quiz Project">
-
-            <div class="project-info">
-                <h2>Online Quiz System</h2>
-                <p>An online quiz application for answering multiple choice questions.</p>
-
-                <div class="technology">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-                <a href="#" class="project-btn">View Project</a>
-            </div>
+            <h3>To-Do List</h3>
+            <p>
+                A task management application
+                for organizing daily activities.
+            </p>
+            <p><b>Technology:</b> HTML, CSS, JavaScript</p>
         </div>
 
         <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="E-commerce Project">
-
-            <div class="project-info">
-                <h2>E-commerce Website</h2>
-                <p>An online shopping website where customers can browse products and add items to cart.</p>
-
-                <div class="technology">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-                <a href="#" class="project-btn">View Project</a>
-            </div>
+            <h3>Student Management System</h3>
+            <p>
+                A simple system for managing
+                student names, IDs and information.
+            </p>
+            <p><b>Technology:</b> HTML, CSS, JavaScript</p>
         </div>
 
-    </section>
+        <div class="project-card">
+            <h3>Online Quiz System</h3>
+            <p>
+                An online quiz application
+                for answering multiple choice questions.
+            </p>
+            <p><b>Technology:</b> HTML, CSS, JavaScript</p>
+        </div>
 
-    <footer>
-        <p>© 2026 My Portfolio | Designed by Naba</p>
-    </footer>
+    </div>
+</section>
+
+<section>
+    <h2>Explore My Profile</h2>
+
+    <p>
+        Learn more about my education,
+        technical skills and personal information.
+    </p>
+
+    <a href="profile.html">View My Profile</a>
+</section>
+
+<footer>
+    <p>© 2026 Khandoker Fariya Afroje Naba</p>
+    <p>Student ID: 1119002</p>
+    <p>All Rights Reserved</p>
+</footer>
 
 </body>
 </html>
-
