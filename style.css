@@ -71,15 +71,15 @@ section p {
 }
 
 .home-pic {
-    width: 180px;
-    height: 180px;
+    width: 120px;
+    height: 120px;
     max-width: 100%;
     object-fit: cover;
     object-position: center;
     border-radius: 50%;
-    border: 5px solid #8b72d6;
+    border: 4px solid #8b72d6;
     display: block;
-    margin: 0 auto 25px;
+    margin: 0 auto 20px;
     box-shadow: 0 5px 15px rgba(120, 104, 216, 0.2);
 }
 
@@ -190,8 +190,8 @@ footer {
     }
 
     .home-pic {
-        width: 150px;
-        height: 150px;
+        width: 120px;
+        height: 120px;
     }
 
     .profile-section .profile-pic {
@@ -199,3 +199,4 @@ footer {
         height: 150px !important;
     }
 }
+
