@@ -52,6 +52,12 @@ section {
     border-radius: 18px;
     box-shadow: 0 5px 18px rgba(120, 104, 216, 0.15);
     border: 1px solid #e4d9fa;
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(120, 104, 216, 0.2);
 }
 
 h2 {
@@ -78,6 +84,18 @@ section a {
 section a:hover {
     background: #e5a6ca;
     color: #493b63;
+}
+
+.profile-section .profile-pic {
+    width: 180px !important;
+    height: 180px !important;
+    max-width: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #8b72d6;
+    display: block;
+    margin: 0 auto 25px;
 }
 
 .project-container {
@@ -129,6 +147,12 @@ footer {
     .project-container {
         grid-template-columns: 1fr;
     }
+
+    .profile-section .profile-pic {
+        width: 150px !important;
+        height: 150px !important;
+    }
 }
+
 
 
