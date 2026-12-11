@@ -6,13 +6,13 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #fff8f5;
+    background: #f3f0ff;
     text-align: center;
-    color: #38243f;
+    color: #493b63;
 }
 
 header {
-    background: linear-gradient(135deg, #493052, #704080, #b47aa5);
+    background: linear-gradient(135deg, #7868d8, #a58be7, #d5b8f0);
     color: white;
     padding: 60px 20px;
 }
@@ -23,11 +23,11 @@ header h1 {
 }
 
 header h3 {
-    color: #fce5ef;
+    color: #fff0fa;
 }
 
 nav {
-    background: #38243f;
+    background: #7764bd;
     padding: 20px;
 }
 
@@ -40,22 +40,22 @@ nav a {
 }
 
 nav a:hover {
-    color: #e9a9c5;
+    color: #ffd6e7;
 }
 
 section {
-    background: #ffffff;
+    background: white;
     margin: 30px auto;
     padding: 35px;
     width: 85%;
     max-width: 850px;
     border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(73, 48, 82, 0.12);
-    border: 1px solid #f0dce6;
+    box-shadow: 0 5px 18px rgba(120, 104, 216, 0.15);
+    border: 1px solid #e4d9fa;
 }
 
 h2 {
-    color: #704080;
+    color: #8065c9;
     margin-bottom: 22px;
 }
 
@@ -64,8 +64,8 @@ h2 {
     height: 180px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid #d99bb8;
-    box-shadow: 0 4px 12px rgba(112, 64, 128, 0.2);
+    border: 5px solid #d99bc5;
+    box-shadow: 0 4px 12px rgba(120, 104, 216, 0.2);
 }
 
 section p {
@@ -75,7 +75,7 @@ section p {
 
 section a {
     display: inline-block;
-    background: #704080;
+    background: #8b72d6;
     color: white;
     padding: 12px 24px;
     border-radius: 25px;
@@ -85,12 +85,12 @@ section a {
 }
 
 section a:hover {
-    background: #d99bb8;
-    color: #38243f;
+    background: #e5a6ca;
+    color: #493b63;
 }
 
 footer {
-    background: #38243f;
+    background: #7764bd;
     color: white;
     padding: 25px;
     margin-top: 40px;
@@ -115,3 +115,4 @@ footer {
         height: 150px;
     }
 }
+
