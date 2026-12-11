@@ -1,115 +1,72 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Khandoker Fariya Afroje Naba | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .project-container {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-            margin-top: 25px;
-        }
-
-        .project-card {
-            background: white;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: 0.3s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        }
-
-        .project-card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-        }
-
-        .project-info {
-            padding: 20px;
-        }
-
-        .project-info h3 {
-            color: #7044c9;
-            margin-bottom: 12px;
-        }
-
-        .project-info p {
-            line-height: 1.6;
-        }
-
-        .technology {
-            color: #7044c9;
-            font-weight: bold;
-            margin-top: 12px;
-        }
-
-        @media (max-width: 768px) {
-            .project-container {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
 </head>
 
 <body>
 
-<header>
-    <h1>Khandoker Fariya Afroje Naba</h1>
-    <h3>Computer Science & Engineering Student</h3>
-    <p>Welcome to My Personal Portfolio</p>
-</header>
+    <header>
+        <h1>Khandoker Fariya Afroje Naba</h1>
+        <p>Computer Science & Engineering Student</p>
+        <p>Welcome to My Personal Portfolio</p>
+    </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="profile.html">Profile</a>
-</nav>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-<section>
-    <h2>Hello! Welcome to My Portfolio</h2>
+    <section class="about" id="about">
+        <h2>About Me</h2>
 
-    <p>
-        I am Khandoker Fariya Afroje Naba,
-        a Computer Science and Engineering student at
-        Bangladesh Army International University of Science
-        and Technology (BAIUST).
-    </p>
+        <p>
+            Hello! I am Khandoker Fariya Afroje Naba.
+            I am a Computer Science and Engineering student.
+            I am interested in learning new technologies,
+            programming and web development.
+            I enjoy creating simple and creative projects
+            using HTML, CSS and JavaScript.
+        </p>
+    </section>
 
-    <p>
-        I am interested in Web Development, Programming
-        and exploring new technologies.
-    </p>
-</section>
+    <section class="education" id="education">
+        <h2>My Education</h2>
 
-<section>
-    <h2>My Interests</h2>
+        <p><strong>Department:</strong> Computer Science & Engineering</p>
 
-    <p>Web Development</p>
-    <p>Programming</p>
-    <p>Technology</p>
-    <p>Creative Projects</p>
-</section>
+        <p><strong>University:</strong> Bangladesh Army International University of Science and Technology (BAIUST)</p>
+    </section>
 
-<section>
-    <h2>My Projects</h2>
+    <section class="interests" id="interests">
+        <h2>My Interests</h2>
 
-    <p>Here are some projects I am learning to build.</p>
+        <p>• Web Development</p>
+        <p>• Programming</p>
+        <p>• Technology</p>
+        <p>• Creative Projects</p>
+    </section>
 
-    <div class="project-container">
+    <section id="projects">
+        <h2>My Projects</h2>
 
-        <div class="project-card">
+        <p class="project-description">
+            Here are some projects I am learning to build.
+        </p>
 
-            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9e?auto=format&fit=crop&w=900&q=80"
-            alt="Calculator Project">
+        <div class="project-container">
 
-            <div class="project-info">
+            <div class="project-card">
+
+                <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=900"
+                     alt="Calculator Project">
 
                 <h3>Calculator</h3>
 
@@ -119,55 +76,71 @@
                     and division.
                 </p>
 
-                <p class="technology">
-                    Technology: HTML, CSS, JavaScript
-                </p>
+                <h4>Technology: HTML, CSS, JavaScript</h4>
 
             </div>
-        </div>
 
-        <div class="project-card">
+            <div class="project-card">
 
-            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
-            alt="Online Quiz System">
-
-            <div class="project-info">
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900"
+                     alt="Online Quiz System">
 
                 <h3>Online Quiz System</h3>
 
                 <p>
-                    An online quiz application
-                    for answering multiple choice questions.
+                    An online quiz application for answering
+                    multiple choice questions.
                 </p>
 
-                <p class="technology">
-                    Technology: HTML, CSS, JavaScript
-                </p>
+                <h4>Technology: HTML, CSS, JavaScript</h4>
 
             </div>
+
+            <div class="project-card">
+
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+                     alt="E-commerce Shopping">
+
+                <h3>E-commerce Management System</h3>
+
+                <p>
+                    An online shopping website where customers
+                    can browse products, add products to cart
+                    and place orders.
+                </p>
+
+                <h4>Technology: HTML, CSS, JavaScript</h4>
+
+            </div>
+
         </div>
+    </section>
 
-    </div>
-</section>
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
 
-<section>
-    <h2>Explore My Profile</h2>
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:fariyanaba@gmail.com">
+                fariyanaba@gmail.com
+            </a>
+        </p>
 
-    <p>
-        Learn more about my education,
-        technical skills and personal information.
-    </p>
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/fariyanaba" target="_blank">
+                Visit My GitHub
+            </a>
+        </p>
+    </section>
 
-    <a href="profile.html">View My Profile</a>
-</section>
-
-<footer>
-    <p>© 2026 Khandoker Fariya Afroje Naba</p>
-    <p>Student ID: 1119002</p>
-    <p>All Rights Reserved</p>
-</footer>
+    <footer>
+        <p>© 2026 Khandoker Fariya Afroje Naba</p>
+        <p>Thank you for visiting my Portfolio!</p>
+    </footer>
 
 </body>
 </html>
+
 
 
