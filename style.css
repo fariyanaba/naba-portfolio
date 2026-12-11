@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
 }
@@ -5,92 +6,137 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f0f4f8;
+    background: #faf5ff;
     text-align: center;
-    color: #333;
+    color: #3d3150;
 }
 
+/* Header Design */
 header {
-    background: linear-gradient(135deg, #176b5b, #23a18a);
+    background: linear-gradient(135deg, #663399, #a569bd, #d8a7e8);
     color: white;
-    padding: 55px 20px;
+    padding: 60px 20px;
 }
 
 header h1 {
-    font-size: 35px;
+    font-size: 38px;
     margin-bottom: 10px;
 }
 
+header p {
+    font-size: 17px;
+}
+
+/* Navigation Bar */
 nav {
-    background: #222;
-    padding: 18px;
+    background: #352044;
+    padding: 20px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 18px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #23a18a;
+    color: #f5b8d2;
 }
 
+/* Section Design */
 section {
     background: white;
     margin: 30px auto;
-    padding: 30px;
+    padding: 35px;
     width: 85%;
     max-width: 850px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(102, 51, 153, 0.12);
+    border: 1px solid #eadcf5;
+    transition: 0.3s;
 }
 
+section:hover {
+    box-shadow: 0 8px 22px rgba(102, 51, 153, 0.18);
+}
+
+/* Heading */
 h2 {
-    color: #176b5b;
+    color: #75429a;
+    margin-bottom: 22px;
 }
 
+/* Profile Image */
 .profile-pic {
     width: 180px;
     height: 180px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid #23a18a;
+    border: 5px solid #bd83d8;
+    box-shadow: 0 4px 12px rgba(117, 66, 154, 0.2);
 }
 
+/* Paragraph */
+section p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Buttons and Links */
 section a {
     display: inline-block;
-    background: #176b5b;
+    background: linear-gradient(135deg, #75429a, #b477c9);
     color: white;
-    padding: 12px 22px;
-    border-radius: 6px;
+    padding: 12px 25px;
+    border-radius: 25px;
     text-decoration: none;
     margin: 8px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 section a:hover {
-    background: #23a18a;
+    background: #e28bb5;
+    transform: translateY(-3px);
 }
 
+/* Footer */
 footer {
-    background: #222;
+    background: #352044;
     color: white;
-    padding: 20px;
+    padding: 25px;
     margin-top: 40px;
 }
 
+footer p {
+    margin: 8px;
+}
+
+/* Mobile Responsive Design */
 @media (max-width: 600px) {
+
     section {
         width: 92%;
-        padding: 20px;
+        padding: 22px;
     }
 
     header h1 {
         font-size: 27px;
     }
 
+    nav {
+        padding: 15px 5px;
+    }
+
     nav a {
         margin: 8px;
+        font-size: 14px;
+    }
+
+    .profile-pic {
+        width: 150px;
+        height: 150px;
     }
 }
