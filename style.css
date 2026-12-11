@@ -34,6 +34,14 @@ h2 {
     color: #176b5b;
 }
 
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #176b5b;
+}
+
 footer {
     background-color: #222;
     color: white;
