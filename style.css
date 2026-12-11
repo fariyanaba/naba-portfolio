@@ -6,30 +6,28 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #faf5ff;
+    background: #fff8f5;
     text-align: center;
-    color: #3d3150;
+    color: #38243f;
 }
 
-/* Header Design */
 header {
-    background: linear-gradient(135deg, #663399, #a569bd, #d8a7e8);
+    background: linear-gradient(135deg, #493052, #704080, #b47aa5);
     color: white;
     padding: 60px 20px;
 }
 
 header h1 {
     font-size: 38px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
-header p {
-    font-size: 17px;
+header h3 {
+    color: #fce5ef;
 }
 
-/* Navigation Bar */
 nav {
-    background: #352044;
+    background: #38243f;
     padding: 20px;
 }
 
@@ -42,97 +40,74 @@ nav a {
 }
 
 nav a:hover {
-    color: #f5b8d2;
+    color: #e9a9c5;
 }
 
-/* Section Design */
 section {
-    background: white;
+    background: #ffffff;
     margin: 30px auto;
     padding: 35px;
     width: 85%;
     max-width: 850px;
     border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(102, 51, 153, 0.12);
-    border: 1px solid #eadcf5;
-    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(73, 48, 82, 0.12);
+    border: 1px solid #f0dce6;
 }
 
-section:hover {
-    box-shadow: 0 8px 22px rgba(102, 51, 153, 0.18);
-}
-
-/* Heading */
 h2 {
-    color: #75429a;
+    color: #704080;
     margin-bottom: 22px;
 }
 
-/* Profile Image */
 .profile-pic {
     width: 180px;
     height: 180px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid #bd83d8;
-    box-shadow: 0 4px 12px rgba(117, 66, 154, 0.2);
+    border: 5px solid #d99bb8;
+    box-shadow: 0 4px 12px rgba(112, 64, 128, 0.2);
 }
 
-/* Paragraph */
 section p {
     line-height: 1.8;
     font-size: 16px;
 }
 
-/* Buttons and Links */
 section a {
     display: inline-block;
-    background: linear-gradient(135deg, #75429a, #b477c9);
+    background: #704080;
     color: white;
-    padding: 12px 25px;
+    padding: 12px 24px;
     border-radius: 25px;
     text-decoration: none;
     margin: 8px;
-    font-weight: bold;
     transition: 0.3s;
 }
 
 section a:hover {
-    background: #e28bb5;
-    transform: translateY(-3px);
+    background: #d99bb8;
+    color: #38243f;
 }
 
-/* Footer */
 footer {
-    background: #352044;
+    background: #38243f;
     color: white;
     padding: 25px;
     margin-top: 40px;
 }
 
-footer p {
-    margin: 8px;
-}
-
-/* Mobile Responsive Design */
 @media (max-width: 600px) {
-
     section {
         width: 92%;
-        padding: 22px;
+        padding: 20px;
     }
 
     header h1 {
         font-size: 27px;
     }
 
-    nav {
-        padding: 15px 5px;
-    }
-
     nav a {
         margin: 8px;
-        font-size: 14px;
     }
 
     .profile-pic {
